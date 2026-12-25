@@ -21,14 +21,17 @@
 
 ---
 
-## 2. Dawn of Verity Corporate LinkedIn Presence (Company Page — No Personal Posting)
+## 2. Dedicated ExhibitBinder Product Presence on LinkedIn (Preserving Dawn of Verity's Institutional Identity)
 
-### Company Page Profile Copy
-- **Page Name:** Dawn of Verity Strategic Intelligence Bureau Inc.
-- **Tagline:** Offline-first legal document-formatting software & strategic intelligence tools. Zero cloud uploads. Perpetual licensing.
+> **Institutional Identity Rule:** Dawn of Verity Strategic Intelligence Bureau Inc. retains its principal strategic intelligence identity, principal website (`https://dawnofverity.com`), and research publications (`https://publications.dawnofverity.com`). ExhibitBinder is published as a **dedicated LinkedIn Product Page / Showcase Page** ("ExhibitBinder — by Dawn of Verity Strategic Intelligence Bureau Inc.") and does **not** redefine the Bureau's main corporate profile.
+
+### Dedicated ExhibitBinder LinkedIn Showcase / Product Page Copy
+- **Page Name:** ExhibitBinder
+- **Affiliation / Parent Organization:** Developed by Dawn of Verity Strategic Intelligence Bureau Inc.
+- **Tagline:** Offline-first legal PDF exhibit binder & hyperlinked indexer by Dawn of Verity Strategic Intelligence Bureau Inc. Zero cloud uploads. Perpetual CAD licensing.
 - **Website:** https://exhibitbinder.dawnofverity.com
-- **Industry:** Legal Services / Software Development
-- **About:** Dawn of Verity Strategic Intelligence Bureau Inc. (Toronto, Canada) builds proprietary, offline-first document-formatting software for corporate legal departments, law firms, litigation support teams, arbitration practitioners, and paralegals. Our flagship release, ExhibitBinder v5.0, assembles hyperlinked, bookmarked, Bates-stamped PDF exhibit binders 100% locally in the browser with zero cloud uploads and one-time perpetual CAD licensing.
+- **Industry:** Software Development (Legal Document Formatting)
+- **About:** ExhibitBinder v5.0 is proprietary, offline-first document-formatting software developed by Dawn of Verity Strategic Intelligence Bureau Inc. (Toronto, Canada) for corporate legal departments, law firms, litigation support teams, arbitration practitioners, and paralegals. Assemble hyperlinked, bookmarked, Bates-stamped PDF exhibit binders 100% locally in your browser with zero cloud uploads and one-time perpetual CAD licensing. Document-formatting software only — not legal advice or a redaction tool.
 
 ### Corporate Post 1 — Corporate Counsel & Legal Operations (Security / Procurement)
 > Legal operations and IT security teams evaluating electronic hearing-bundle software face a recurring bottleneck: cloud bundling tools require uploading privileged client evidence to third-party servers and charge per-seat monthly subscriptions.
