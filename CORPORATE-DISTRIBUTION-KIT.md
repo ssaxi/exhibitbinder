@@ -13,7 +13,9 @@
 | **Legaltech Hub** | **PENDING — DO NOT DUPLICATE** | Submission already filed; await ~2 business day review. |
 | **LawNext Legal Tech Directory** | **PENDING — DO NOT DUPLICATE** | Directory application already filed. |
 | **GitHub Showcase + v5.0.0 Release** | **LIVE** | `https://github.com/ssaxi/exhibitbinder` (proprietary LICENSE, 10 legal-tech topics, v5.0.0 release). |
-| **Google Search Console & Bing/IndexNow** | **LIVE** | 25 canonical URLs + 4 images submitted and processed (`0` errors). |
+| **Google Search Console & Bing/IndexNow** | **LIVE** | 26 canonical URLs (incl. ONCA guide) + 4 images submitted (`f4ea687d`, `0` errors). |
+| **SourceForge (\$19 paid)** | **DECLINED — DO NOT PAY** | Explicitly declined by owner (\$0 spend policy). |
+| **Theorem** | **PENDING — DO NOT DUPLICATE** | Clarification pending; do not send redundant follow-ups. |
 | **ChatGPT Paid Ads** | **DEFERRED** | Research complete; not recommended / no spend authorized. |
 | **OathLamp (`oathlamp.ca`)** | **READY TO SEND** | Send sourced vendor listing email to `hello@oathlamp.ca` (§3 below). |
 | **LawNext Editorial Placement** | **READY TO PITCH** | Independent non-promotional Buyer's Guide pitch via `land.lawnext.com/contribute-to-lawnext` (§4 below). |
