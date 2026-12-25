@@ -41,6 +41,7 @@ No subscriptions, no DRM, no online activation server. Optional paid upgrades ap
 - [Paralegal & Law Firm ROI Calculator](https://exhibitbinder.dawnofverity.com/guides/paralegal-firm-roi-calculator)
 - [Ontario LTB Evidence Binder Guide](https://exhibitbinder.dawnofverity.com/guides/ontario-ltb-evidence-binder)
 - [Ontario Small Claims Exhibit Book Guide](https://exhibitbinder.dawnofverity.com/guides/ontario-small-claims-exhibit-book)
+- [Ontario Court of Appeal: Bookmarked Exhibit Book Workflow](guides/ontario-court-of-appeal-bookmarked-exhibit-books.md)
 - [BC CRT Evidence Organizer](https://exhibitbinder.dawnofverity.com/guides/bc-crt-evidence-organizer)
 - [Alberta Civil Bookmarked PDF Bundle Guide](https://exhibitbinder.dawnofverity.com/guides/alberta-civil-bookmarked-pdf-bundle)
 - [UK Family Court PD27A E-Bundle Guide](https://exhibitbinder.dawnofverity.com/guides/uk-family-court-pd27a-e-bundle)
