@@ -14,4 +14,4 @@ The [Court of Appeal for Ontario's General Practice Direction](https://www.ontar
 
 ExhibitBinder assembles PDF exhibit binders locally in the browser. It is a document-formatting tool, not a legal adviser, an OCR or redaction service, an e-filing service, or a guarantee of court acceptance. The free interactive demo is watermarked and is for evaluation, not filing.
 
-[Try the interactive ExhibitBinder demo](https://exhibitbinder.dawnofverity.com).
+[Try the interactive ExhibitBinder demo](https://exhibitbinder.dawnofverity.com/demo).
